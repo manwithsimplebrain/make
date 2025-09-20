@@ -1,3 +1,4 @@
+#!/usr/bin/make
 function create_file() {
     if [[ $# -lt 2 || -z "$2" ]]
     then
